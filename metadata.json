@@ -1,0 +1,5 @@
+{
+  "name": "StudyWise Assistant",
+  "description": "A clean, mobile-friendly study assistant that generates summaries, key points, questions, and quizzes for any topic.",
+  "requestFramePermissions": []
+}
