@@ -1,20 +1,51 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 📚 AI Study Assistant
 
-# Run and deploy your AI Studio app
+An AI-powered Study Assistant that helps students learn faster by generating structured study materials from any topic.
 
-This contains everything you need to run your app locally.
+## 🚀 Features
 
-View your app in AI Studio: https://ai.studio/apps/2565db96-8ee3-4281-bbe0-a983a5a039ef
+- 📖 AI-generated topic summaries
+- 🎯 Key points for quick revision
+- ❓ Important study questions
+- 📝 Interactive quizzes
+- 📂 Revision history
+- ⚡ Clean and responsive interface
 
-## Run Locally
+## 🛠️ Tech Stack
 
-**Prerequisites:**  Node.js
+- React
+- Vite
+- Tailwind CSS
+- Google Gemini API
+- JavaScript
 
+## 📌 Problem Statement
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Students often struggle to identify the most important information while studying and quickly forget what they learn. Creating notes manually is time-consuming and inefficient.
+
+## 💡 Solution
+
+This application generates concise summaries, key points, important questions, quizzes, and maintains a revision history to help students study more effectively using AI.
+
+## 📸 Screenshots
+
+*(Add screenshots here after capturing your application.)*
+
+## ▶️ Installation
+
+```bash
+npm install
+npm run dev
+```
+
+## 🔮 Future Improvements
+
+- User Login
+- PDF Export
+- Flashcards
+- Progress Tracking
+- Personalized Learning
+
+## 👩‍💻 Author
+
+**Maneesha Surakanti**
